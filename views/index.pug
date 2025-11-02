@@ -1,0 +1,15 @@
+doctype html
+html
+    head
+        title Home
+        link(rel="icon" href="/favicon.ico")
+    body(style=`background:${theme === 'dark' ? '#222' : '#fff'}; color:${theme === 'dark' ? '#fff' : '#000'}`)
+        h1 Welcome!
+        form(action="/set-theme" method="POST")
+            label Choose theme:
+            select(name="theme")
+                option(value="light") Light
+                option(value="dark") Dark
+            button(type="submit") Save
+        a(href="/login") Login
+        a(href="/register") Register
